@@ -1,0 +1,62 @@
+<!doctype html>
+<!--
+  Plantilla de la imagen que muestra WhatsApp (og:image) al compartir el link.
+  Genera assets/img/vista-previa.jpg (1200×630). Para regenerarla:
+    "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless=new --hide-scrollbars
+      --window-size=1200,630 --force-device-scale-factor=1 --virtual-time-budget=8000
+      --screenshot=<ruta>.png herramientas/vista-previa.html
+  y convertir el PNG a JPG (WhatsApp prefiere imágenes livianas, < 300 KB).
+-->
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Jost:wght@300;400&family=Pinyon+Script&display=block">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: url('../assets/svg/relieve.svg') center / cover no-repeat, #1e2843;
+    display: grid; place-items: center;
+    color: #f7f3ea;
+    font-family: 'Jost', sans-serif;
+  }
+  /* velo central para que el texto se lea sobre el relieve */
+  body::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse 46% 52% at 50% 50%, rgba(20, 27, 48, .72), rgba(20, 27, 48, 0) 100%);
+  }
+  .marco {
+    position: absolute; inset: 26px;
+    border: 1px solid rgba(247, 243, 234, .28);
+  }
+  .marco::after {
+    content: ''; position: absolute; inset: 7px;
+    border: 1px solid rgba(247, 243, 234, .14);
+  }
+  .centro { position: relative; text-align: center; }
+  .sello { width: 74px; margin: 0 auto 6px; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .45)); }
+  .nombres {
+    font-family: 'Pinyon Script', cursive;
+    font-size: 122px; line-height: 1.1; font-weight: 400;
+    margin: 0; letter-spacing: .5px;
+    text-shadow: 0 2px 10px rgba(5, 8, 20, .45);
+  }
+  .linea {
+    display: flex; align-items: center; justify-content: center; gap: 22px;
+    margin-top: 10px;
+    font-size: 24px; font-weight: 300; letter-spacing: 9px;
+    color: rgba(247, 243, 234, .88);
+  }
+  .linea::before, .linea::after {
+    content: ''; width: 64px; height: 1px; background: rgba(247, 243, 234, .45);
+  }
+</style>
+</head>
+<body>
+  <div class="marco"></div>
+  <div class="centro">
+    <img class="sello" src="../assets/svg/sello-marfil.svg" alt="">
+    <h1 class="nombres">Belu y Agus</h1>
+    <div class="linea">08 · 05 · 2027</div>
+  </div>
+</body>
+</html>
