@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs>
+  <radialGradient id="cera" cx="40%" cy="35%" r="75%">
+    <stop offset="0" stop-color="#fbf7ec"/>
+    <stop offset=".6" stop-color="#ece4d0"/>
+    <stop offset="1" stop-color="#cfc3a6"/>
+  </radialGradient>
+  <radialGradient id="hueco" cx="60%" cy="65%" r="70%">
+    <stop offset="0" stop-color="#fbf7ec"/>
+    <stop offset=".75" stop-color="#ece4d0"/>
+    <stop offset="1" stop-color="#cfc3a6"/>
+  </radialGradient>
+  <linearGradient id="aro" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#cfc3a6"/>
+    <stop offset=".5" stop-color="#ece4d0"/>
+    <stop offset="1" stop-color="#fbf7ec"/>
+  </linearGradient>
+  <filter id="grabado" x="-10%" y="-10%" width="120%" height="120%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation=".7" result="b"/>
+    <feOffset in="b" dx="-1" dy="-1.1" result="o1"/>
+    <feFlood flood-color="#a99c7c" flood-opacity=".85"/>
+    <feComposite in2="o1" operator="in" result="s"/>
+    <feOffset in="b" dx=".9" dy="1" result="o2"/>
+    <feFlood flood-color="#ffffff" flood-opacity=".45"/>
+    <feComposite in2="o2" operator="in" result="l"/>
+    <feMerge><feMergeNode in="s"/><feMergeNode in="l"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<path d="M191.33,100 C192.11,107.14 191.47,115.18 189.24,122 C187.01,128.81 180.7,133.84 177.95,140.91 C175.21,147.99 177.17,158.84 172.76,164.46 C168.35,170.07 158.21,171.08 151.49,174.6 C144.78,178.12 139.24,183.18 132.46,185.59 C125.68,188 118.09,187.96 110.81,189.05 C103.54,190.15 95.82,193.27 88.81,192.16 C81.8,191.05 75.6,185.13 68.76,182.38 C61.92,179.63 55.07,178.32 47.76,175.68 C40.45,173.04 28.98,172.44 24.9,166.53 C20.83,160.62 25.33,147.75 23.32,140.24 C21.31,132.74 14.84,128.19 12.85,121.48 C10.86,114.77 11.89,107.28 11.4,100 C10.91,92.72 8.22,84.65 9.92,77.8 C11.62,70.94 18.06,65.31 21.62,58.86 C25.18,52.42 27.57,45.8 31.3,39.13 C35.03,32.47 37.67,22.23 44,18.87 C50.33,15.52 61.8,20.71 69.28,19 C76.76,17.29 82.02,9.67 88.9,8.62 C95.79,7.56 103.53,11.23 110.6,12.68 C117.68,14.14 124.85,14.77 131.35,17.34 C137.85,19.91 143.65,24.25 149.63,28.1 C155.6,31.96 160.66,36.25 167.21,40.46 C173.76,44.66 186.03,46.88 188.92,53.33 C191.81,59.78 184.14,71.39 184.54,79.16 C184.94,86.94 190.54,92.86 191.33,100Z" fill="url(#cera)" stroke="#bdb090" stroke-width="1.2"/>
+<path d="M184.94,100 C185.66,106.64 185.06,114.11 182.99,120.46 C180.92,126.8 175.05,131.47 172.5,138.05 C169.94,144.63 171.77,154.72 167.66,159.95 C163.56,165.17 154.13,166.1 147.89,169.38 C141.64,172.65 136.49,177.36 130.19,179.6 C123.88,181.84 116.82,181.8 110.06,182.82 C103.29,183.84 96.11,186.75 89.59,185.71 C83.07,184.68 77.31,179.17 70.94,176.61 C64.58,174.06 58.22,172.84 51.42,170.38 C44.62,167.93 33.95,167.36 30.16,161.87 C26.37,156.38 30.56,144.41 28.69,137.43 C26.82,130.44 20.8,126.21 18.95,119.98 C17.1,113.74 18.05,106.77 17.6,100 C17.14,93.23 14.64,85.73 16.23,79.35 C17.81,72.98 23.8,67.74 27.11,61.74 C30.42,55.75 32.64,49.59 36.11,43.39 C39.57,37.2 42.03,27.67 47.92,24.55 C53.81,21.43 64.47,26.26 71.43,24.67 C78.39,23.08 83.28,15.99 89.68,15.01 C96.09,14.03 103.28,17.44 109.86,18.8 C116.44,20.15 123.11,20.73 129.16,23.12 C135.2,25.51 140.6,29.55 146.15,33.13 C151.71,36.72 156.41,40.72 162.5,44.63 C168.59,48.54 180.01,50.6 182.7,56.6 C185.38,62.6 178.25,73.39 178.62,80.62 C178.99,87.86 184.21,93.36 184.94,100Z" fill="none" stroke="#fbf7ec" stroke-opacity=".45" stroke-width="2"/>
+<circle cx="100" cy="100" r="64" fill="url(#hueco)"/>
+<circle cx="100" cy="100" r="64" fill="none" stroke="url(#aro)" stroke-width="5"/>
+<circle cx="100" cy="100" r="58" fill="none" stroke="#cfc3a6" stroke-opacity=".35" stroke-width="1"/>
+<g filter="url(#grabado)" fill="#efe8d6" stroke="#efe8d6" stroke-linecap="round">
+  <path d="M100,148 C99,128 101,96 100,56" fill="none" stroke-width="2.2"/>
+  <path transform="translate(100,132) rotate(218)" d="M0,0 C6.6,-6.5 16.5,-5.2 22,0 C16.5,5.2 6.6,6.5 0,0Z"/>
+  <path transform="translate(100,132) rotate(-38)" d="M0,0 C6.6,-6.5 16.5,-5.2 22,0 C16.5,5.2 6.6,6.5 0,0Z"/>
+  <path transform="translate(100,119) rotate(218)" d="M0,0 C5.94,-6 14.85,-4.8 19.8,0 C14.85,4.8 5.94,6 0,0Z"/>
+  <path transform="translate(100,119) rotate(-38)" d="M0,0 C5.94,-6 14.85,-4.8 19.8,0 C14.85,4.8 5.94,6 0,0Z"/>
+  <path transform="translate(100,106) rotate(218)" d="M0,0 C5.28,-5.5 13.2,-4.4 17.6,0 C13.2,4.4 5.28,5.5 0,0Z"/>
+  <path transform="translate(100,106) rotate(-38)" d="M0,0 C5.28,-5.5 13.2,-4.4 17.6,0 C13.2,4.4 5.28,5.5 0,0Z"/>
+  <path transform="translate(100,93) rotate(218)" d="M0,0 C4.62,-5 11.55,-4 15.4,0 C11.55,4 4.62,5 0,0Z"/>
+  <path transform="translate(100,93) rotate(-38)" d="M0,0 C4.62,-5 11.55,-4 15.4,0 C11.55,4 4.62,5 0,0Z"/>
+  <path transform="translate(100,80) rotate(218)" d="M0,0 C3.96,-4.5 9.9,-3.6 13.2,0 C9.9,3.6 3.96,4.5 0,0Z"/>
+  <path transform="translate(100,80) rotate(-38)" d="M0,0 C3.96,-4.5 9.9,-3.6 13.2,0 C9.9,3.6 3.96,4.5 0,0Z"/>
+  <path transform="translate(100,67) rotate(218)" d="M0,0 C3.3,-4 8.25,-3.2 11,0 C8.25,3.2 3.3,4 0,0Z"/>
+  <path transform="translate(100,67) rotate(-38)" d="M0,0 C3.3,-4 8.25,-3.2 11,0 C8.25,3.2 3.3,4 0,0Z"/>
+  <path transform="translate(100,58) rotate(-90)" d="M0,0 C4,-5 10,-5 14,0 C10,5 4,5 0,0Z"/>
+</g>
+<ellipse cx="72" cy="62" rx="22" ry="9" transform="rotate(-35 72 62)" fill="#fff" opacity=".22"/>
+</svg>

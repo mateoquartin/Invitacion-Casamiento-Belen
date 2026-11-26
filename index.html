@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Belén &amp; Agustín · 08.05.2027</title>
+  <meta name="description" content="Invitación a la boda de Belén y Agustín, 8 de mayo de 2027.">
+  <meta property="og:title" content="Belén &amp; Agustín · 08.05.2027">
+  <meta property="og:description" content="Invitación a nuestra boda. Tocá para abrir.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#e6e4df">
+  <link rel="icon" href="assets/svg/sello-azul.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap">
+  <link rel="preload" as="image" href="assets/svg/relieve.svg">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/datos.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+<main id="app">
+
+  <!-- ============================ PORTADA ============================ -->
+  <section class="vista vista-portada" data-vista="portada" aria-labelledby="titulo-portada">
+    <div class="portada">
+      <header class="portada__titulo">
+        <h1 id="titulo-portada" class="nombres-linea" tabindex="-1">
+          <span class="nombre" data-nombre="1"></span>
+          <span class="amp">&amp;</span>
+          <span class="nombre" data-nombre="2"></span>
+        </h1>
+        <p class="portada__fecha"><time data-campo="fecha.corta" data-fecha></time></p>
+      </header>
+
+      <div class="escena">
+        <img class="flor flor--portada-a" data-flor="alto" alt="" aria-hidden="true">
+        <button class="sobre-boton" type="button" aria-expanded="false" aria-label="Abrir la invitación">
+          <span class="sobre sobre--portada" aria-hidden="true">
+            <span class="sobre__dorso"></span>
+            <span class="sobre__tarjeta"><span class="sobre__frase" data-campo="fraseSobre"></span><span class="sobre__frase2" data-campo="fraseSobre2"></span></span>
+            <span class="sobre__frente"><span></span></span>
+            <span class="sobre__solapa"><span></span></span>
+            <img class="sobre__sello" src="assets/svg/sello-marfil.svg" alt="">
+          </span>
+          <span class="pista">
+            <svg class="pista__flecha" viewBox="0 0 40 46" aria-hidden="true"><path d="M30 2 C 32 20, 22 34, 6 40 M6 40 l7 -6 M6 40 l9 2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            <span class="pista__texto" data-campo="textoAbrir"></span>
+          </span>
+        </button>
+        <img class="flor flor--portada-b" data-flor="esquina" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== INVITACIÓN ABIERTA ======================= -->
+  <section class="vista vista-invitacion" data-vista="invitacion" aria-labelledby="titulo-invitacion" hidden>
+    <h1 id="titulo-invitacion" class="solo-lectores" tabindex="-1">Invitación a la boda de <span data-campo="nombres.primero"></span> y <span data-campo="nombres.segundo"></span></h1>
+
+    <div class="mesa">
+      <!-- Sobre abierto con la tarjeta que asoma -->
+      <div class="pieza p-sobre" style="--i:0">
+        <div class="sobre sobre--abierto abierto">
+          <span class="sobre__dorso"></span>
+          <span class="sobre__solapa"><span></span></span>
+          <p class="sobre__tarjeta"><span class="sobre__frase" data-campo="fraseSobre"></span><span class="sobre__frase2" data-campo="fraseSobre2"></span></p>
+          <span class="sobre__frente"><span></span></span>
+          <img class="sobre__sello" src="assets/svg/sello-marfil.svg" alt="">
+        </div>
+      </div>
+      <img class="pieza flor p-ramo-a" data-flor="alto" alt="" style="--i:1">
+
+      <!-- Nombres -->
+      <article class="pieza p-nombres tarjeta tarjeta--azul" style="--i:2" aria-label="Novios">
+        <p class="tarjeta__sobretitulo">Acompañanos en<br>nuestra boda</p>
+        <p class="nombres-apilados">
+          <span class="nombre" data-nombre="1"></span>
+          <span class="amp">&amp;</span>
+          <span class="nombre" data-nombre="2"></span>
+        </p>
+      </article>
+
+      <!-- Fecha y lugares -->
+      <article class="pieza p-fecha tarjeta tarjeta--marfil" style="--i:3" aria-label="Fecha y lugar">
+        <p class="fecha-apilada">
+          <time data-fecha>
+            <span class="fecha__dia" data-campo="fecha.dia"></span>
+            <span class="fecha__mes nombre" data-mes></span>
+            <span class="fecha__anio" data-campo="fecha.anio"></span>
+          </time>
+        </p>
+        <div class="lugares" data-lugares></div>
+      </article>
+      <img class="pieza flor p-ramo-b" data-flor="esquina" alt="" style="--i:4">
+      <img class="pieza flor p-ramo-c" data-flor="chico" alt="" style="--i:5">
+
+      <!-- Acceso a Detalles -->
+      <a class="pieza p-disco" href="#detalles" style="--i:6" aria-label="Ver los detalles de la boda">
+        <span class="disco__arriba">Tocá para<br>ver los</span>
+        <span class="disco__script">Detalles</span>
+      </a>
+
+      <!-- Confirmación de asistencia -->
+      <img class="pieza p-floral" data-imagen="floral" alt="" style="--i:7">
+      <a class="pieza p-asistencia tarjeta tarjeta--marfil" href="#confirmar" style="--i:8" aria-label="Confirmá tu asistencia">
+        <span class="asistencia__caps">Confirmá tu</span>
+        <span class="asistencia__script">Asistencia</span>
+        <span class="asistencia__caps">aquí</span>
+      </a>
+      <img class="pieza p-sello-chico" src="assets/svg/sello-azul.svg" alt="" style="--i:8">
+
+      <!-- Acceso a Nuestra historia -->
+      <a class="pieza p-historia" href="#historia" style="--i:9" aria-label="Ver nuestra historia">
+        <figure class="polaroid polaroid--1"><span class="polaroid__foto" data-foto="invitacion.0"></span><figcaption>Nuestra</figcaption></figure>
+        <figure class="polaroid polaroid--3"><span class="polaroid__foto" data-foto="invitacion.2"></span></figure>
+        <figure class="polaroid polaroid--2"><span class="polaroid__foto" data-foto="invitacion.1"></span><figcaption>Historia aquí</figcaption></figure>
+        <img class="flor polaroid__flor" data-flor="polaroid" alt="">
+      </a>
+    </div>
+
+    <!-- Franja final -->
+    <footer class="franja" data-fondo="franja">
+      <p class="nombres-linea nombres-linea--claro">
+        <span class="nombre" data-nombre="1"></span>
+        <span class="amp">&amp;</span>
+        <span class="nombre" data-nombre="2"></span>
+      </p>
+      <p class="franja__fecha"><time data-campo="fecha.corta" data-fecha></time></p>
+    </footer>
+  </section>
+
+  <!-- ============================ DETALLES ============================ -->
+  <section class="vista vista-detalles" data-vista="detalles" aria-labelledby="titulo-detalles" hidden>
+    <header class="cabecera" data-fondo="cabecera">
+      <a class="cabecera__volver" href="#invitacion">Tocá para volver a la invitación</a>
+      <h1 id="titulo-detalles" class="cabecera__titulo" tabindex="-1"><span class="cabecera__script">Detalles</span></h1>
+    </header>
+
+    <div class="pagina pagina--detalles">
+      <p class="pagina__intro" data-campo="detalles.intro"></p>
+
+      <div class="detalles-grilla">
+        <section class="bloque bloque--itinerario" aria-labelledby="t-itinerario">
+          <h2 id="t-itinerario" class="bloque__titulo">Itinerario</h2>
+          <ol class="itinerario" data-itinerario></ol>
+        </section>
+
+        <div class="detalles-lateral">
+          <section class="bloque bloque--vestimenta" aria-labelledby="t-vestimenta">
+            <h2 id="t-vestimenta" class="bloque__titulo">Vestimenta</h2>
+            <div class="bloque__icono" data-icono="vestimenta"></div>
+            <p class="vestimenta__codigo" data-vestimenta-codigo></p>
+            <p class="bloque__texto" data-vestimenta-texto></p>
+          </section>
+
+          <section class="bloque bloque--regalos" aria-labelledby="t-regalos">
+            <h2 id="t-regalos" class="bloque__titulo">Regalos</h2>
+            <div class="bloque__icono" data-icono="regalo"></div>
+            <p class="bloque__texto" data-campo="detalles.regalos.texto"></p>
+            <dl class="cuentas" data-cuentas></dl>
+          </section>
+        </div>
+      </div>
+
+      <p class="pagina__pie"><a class="boton-linea" href="#invitacion">Volver a la invitación</a></p>
+    </div>
+  </section>
+
+  <!-- ========================= NUESTRA HISTORIA ========================= -->
+  <section class="vista vista-historia" data-vista="historia" aria-labelledby="titulo-historia" hidden>
+    <header class="cabecera" data-fondo="cabecera">
+      <a class="cabecera__volver" href="#invitacion">Tocá para volver a la invitación</a>
+      <h1 id="titulo-historia" class="cabecera__titulo" tabindex="-1">
+        <span class="cabecera__caps">Nuestra</span>
+        <span class="cabecera__script">Historia</span>
+      </h1>
+    </header>
+
+    <div class="pagina pagina--historia">
+      <div class="collage" aria-label="Fotos de los novios" role="group">
+        <img class="flor collage__flores" data-flor="columna" alt="">
+        <figure class="marco marco--1"><span class="marco__foto" data-foto="historia.0"></span></figure>
+        <figure class="marco marco--2"><span class="marco__foto" data-foto="historia.1"></span></figure>
+        <figure class="marco marco--3"><span class="marco__foto" data-foto="historia.2"></span></figure>
+        <img class="collage__sello" src="assets/svg/sello-azul.svg" alt="">
+      </div>
+      <div class="relato" data-historia></div>
+      <p class="pagina__pie"><a class="boton-linea" href="#invitacion">Volver a la invitación</a></p>
+    </div>
+  </section>
+
+  <!-- ============================ CONFIRMAR ============================ -->
+  <section class="vista vista-confirmar" data-vista="confirmar" aria-labelledby="titulo-confirmar" hidden>
+    <div class="confirmar">
+      <p class="confirmar__volver"><a href="#invitacion">← Volver a la invitación</a></p>
+
+      <header class="confirmar__banner">
+        <img class="flor confirmar__flor confirmar__flor--izq" data-flor="chico" alt="">
+        <p class="nombres-linea nombres-linea--claro" aria-hidden="true">
+          <span class="nombre" data-nombre="1"></span>
+          <span class="amp">&amp;</span>
+          <span class="nombre" data-nombre="2"></span>
+        </p>
+        <p class="confirmar__banner-fecha" aria-hidden="true" data-campo="fecha.corta"></p>
+        <img class="flor confirmar__flor confirmar__flor--der" data-flor="chico" alt="">
+      </header>
+
+      <div class="hoja hoja--titulo">
+        <h1 id="titulo-confirmar" class="hoja__titulo" tabindex="-1">Confirmá tu asistencia</h1>
+        <p class="hoja__sub"><span data-campo="nombres.primero"></span> &amp; <span data-campo="nombres.segundo"></span> · <span data-campo="fecha.corta"></span></p>
+        <p>Nos encantaría contar con vos en este día tan especial. ¡Nos vemos pronto!</p>
+        <p class="hoja__limite" data-limite></p>
+      </div>
+
+      <!-- Estado: ya confirmó en este dispositivo -->
+      <div class="hoja hoja--aviso" data-rsvp="previo" hidden>
+        <p data-rsvp-previo-texto></p>
+        <button type="button" class="boton-linea" data-accion="nueva-respuesta">Enviar otra confirmación</button>
+      </div>
+
+      <!-- Estado: plazo vencido -->
+      <div class="hoja hoja--aviso" data-rsvp="cerrado" hidden>
+        <p>El plazo para confirmar terminó el <span data-campo="rsvp.fechaLimiteTexto"></span>. Si necesitás avisarnos algo, escribinos directamente.</p>
+      </div>
+
+      <form class="formulario" data-rsvp="formulario" novalidate>
+        <div class="hoja campo">
+          <label class="campo__etiqueta" for="f-nombre">Nombre y apellido <span class="req" aria-hidden="true">*</span></label>
+          <input class="campo__entrada" id="f-nombre" name="nombre" type="text" autocomplete="name" required maxlength="120" aria-describedby="e-nombre">
+          <p class="campo__error" id="e-nombre" aria-live="polite"></p>
+        </div>
+
+        <fieldset class="hoja campo" aria-describedby="e-asiste">
+          <legend class="campo__etiqueta">¿Venís? <span class="req" aria-hidden="true">*</span></legend>
+          <label class="opcion"><input type="radio" name="asiste" value="Sí" required> <span>Sí, ¡ahí voy a estar!</span></label>
+          <label class="opcion"><input type="radio" name="asiste" value="No"> <span>Lamentablemente no voy a poder ir</span></label>
+          <p class="campo__error" id="e-asiste" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="si-asiste" data-si-asiste hidden>
+          <div class="hoja campo">
+            <label class="campo__etiqueta" for="f-acomp">¿Cuántos acompañantes vienen con vos?</label>
+            <select class="campo__entrada campo__entrada--select" id="f-acomp" name="cantidad_acompanantes"></select>
+            <div class="acompanantes" data-acompanantes></div>
+          </div>
+
+          <div class="hoja campo">
+            <label class="campo__etiqueta" for="f-restricciones">Restricciones alimentarias</label>
+            <p class="campo__ayuda" id="a-restricciones">Vegetariano, vegano, celíaco, alergias… Si es de un acompañante, indicá de quién.</p>
+            <input class="campo__entrada" id="f-restricciones" name="restricciones" type="text" maxlength="300" aria-describedby="a-restricciones">
+          </div>
+
+          <div class="hoja campo">
+            <label class="campo__etiqueta" for="f-cancion">Canción que no puede faltar</label>
+            <p class="campo__ayuda" id="a-cancion">Tema y artista.</p>
+            <input class="campo__entrada" id="f-cancion" name="cancion" type="text" maxlength="150" aria-describedby="a-cancion">
+          </div>
+        </div>
+
+        <div class="hoja campo">
+          <label class="campo__etiqueta" for="f-mensaje">Mensaje para los novios <span class="opcional">(opcional)</span></label>
+          <textarea class="campo__entrada campo__entrada--area" id="f-mensaje" name="mensaje" rows="3" maxlength="800"></textarea>
+        </div>
+
+        <div class="formulario__acciones">
+          <button class="boton" type="submit" data-enviar>Enviar confirmación</button>
+          <p class="formulario__estado" data-estado role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <!-- Estado: enviado -->
+      <div class="hoja hoja--gracias" data-rsvp="gracias" hidden tabindex="-1">
+        <img class="gracias__sello" src="assets/svg/sello-azul.svg" alt="">
+        <p class="gracias__titulo" data-gracias-titulo></p>
+        <p class="gracias__nota" data-gracias-nota hidden></p>
+        <p class="gracias__acciones">
+          <a class="boton" href="#invitacion">Volver a la invitación</a>
+          <button type="button" class="boton-linea" data-accion="nueva-respuesta">Enviar otra confirmación</button>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<noscript><p class="sin-js">Para ver la invitación necesitás activar JavaScript en tu navegador.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,8 @@
+Poné acá las fotos de la pareja (JPG o WEBP, de unos 1200 px del lado más largo).
+Después escribí sus rutas en js/datos.js, sección "fotos". Ejemplo:
+
+  invitacion: [
+    { src: 'assets/fotos/polaroid-1.jpg', alt: 'Belén y Agustín en la playa', color: false },
+    ...
+
+color: false → se muestra en blanco y negro.  color: true → a color.

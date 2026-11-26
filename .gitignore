@@ -1,0 +1,12 @@
+# Capturas de referencia de otro estudio: solo para uso local
+referencias/
+
+# Configuración local
+.claude/settings.local.json
+node_modules/
+.vercel/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
